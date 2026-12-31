@@ -1,17 +1,17 @@
-# Dusteau Delight
+ Gusteau Delight
 
 A simple restaurant website built 
-## Features
+ Features
 - Home page with restaurant introduction.
 - Menu page displaying food items and prices.
 - About page with basic restaurant information.
 - Navigation between pages using JavaScript.
 
-## Built With
+ Built With
 - HTML
 - CSS
 - JavaScript
 - Webpack
 
-## Purpose
+ Purpose
 This project helped me practice JavaScript modules, DOM manipulation, and Webpack.
